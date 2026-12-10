@@ -17,7 +17,7 @@ A PaperMC plugin that broadcasts a message at dawn each in-game day.
 ./gradlew build
 ```
 
-Output: `build/libs/DayAnnouncer-1.4.0.jar`
+Output: `build/libs/DayAnnouncer-1.4.1.jar`
 
 ---
 
@@ -26,7 +26,7 @@ Output: `build/libs/DayAnnouncer-1.4.0.jar`
 Copy the JAR to your server's `plugins/` directory:
 
 ```bash
-cp build/libs/DayAnnouncer-1.4.0.jar /path/to/server/plugins/
+cp build/libs/DayAnnouncer-1.4.1.jar /path/to/server/plugins/
 ```
 
 Restart the server. A default `config.yml` is generated in `plugins/DayAnnouncer/`.
