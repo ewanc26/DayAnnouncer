@@ -10,6 +10,7 @@ import uk.ewancroft.dayannouncer.config.PluginConfig
 import uk.ewancroft.dayannouncer.config.WorldConfig
 import uk.ewancroft.dayannouncer.listener.TimeSkipListener
 import uk.ewancroft.dayannouncer.message.AnnounceDispatcher
+import uk.ewancroft.dayannouncer.support.SupportNotice
 import uk.ewancroft.dayannouncer.message.MessageFormatter
 import uk.ewancroft.dayannouncer.task.DayCheckTask
 import uk.ewancroft.dayannouncer.util.UpdateChecker
@@ -35,6 +36,7 @@ class DayAnnouncer : JavaPlugin() {
 
     override fun onEnable() {
         saveDefaultConfig()
+        SupportNotice.maybeLog(dataFolder, { logger.info(it) })
 
         Metrics(this, 0)
         UpdateChecker(this, "ewanc26", "DayAnnouncer").checkAsync()
